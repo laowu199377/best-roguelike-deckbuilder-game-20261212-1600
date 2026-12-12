@@ -1,8 +1,8 @@
 # EMBERDEEP — a roguelike deckbuilder
 
-[![make.fun competition](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
-[![make.fun competition](https://make.fun/badge/laowu199377/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/badge/laowu199377/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)
-[![make.fun competition](https://make.fun/badge/laowu199377/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/badge/laowu199377/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)
+[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/laowu199377/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/laowu199377/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 
 Descend fifteen floors of branching rooms, draft a deck from the ashes, and
 slay **Vulkhar, the Furnace King**. Every enemy shows its intent before it
